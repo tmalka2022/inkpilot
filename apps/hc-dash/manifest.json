@@ -1,0 +1,8 @@
+{
+    "name": "Agent Dashboard",
+    "loadsBackend": true,
+    "entry": "/ui/main.qml",
+    "id": "hc-dash",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

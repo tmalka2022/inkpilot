@@ -1,0 +1,14 @@
+bridge/hc-bridge
+apps/hc-dash/output/
+.DS_Store
+*.png
+!apps/hc-dash/icon.png
+token
+*.token
+bridge.conf
+.env
+!docs/img/*.png
+!docs/img/screens/*.png
+bridge/bridge
+apps/hc-dash/backend/backend
+__pycache__/
